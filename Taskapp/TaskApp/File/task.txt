@@ -1,0 +1,5 @@
+1 | Assignment work | LOW
+2 | Home work | HIGH
+3 | Project_work | low
+4 | Debug | medium
+5 | test | high
